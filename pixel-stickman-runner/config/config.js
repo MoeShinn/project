@@ -50,7 +50,7 @@ window.GAME_CONFIG = {
     breakBase: 20,         // điểm phá 1 chướng ngại (nhân với combo)
     comboWindowSec: 3,     // phá tiếp trong ngần này giây thì tăng combo
     comboMax: 5,
-    coinsPer100Score: 1    // thưởng xu cuối ván: mỗi 100 điểm được bao nhiêu xu
+    coinsPer100Score: 10    // thưởng xu cuối ván: mỗi 100 điểm được bao nhiêu xu
   },
 
   /* ---------- Sinh chướng ngại ---------- */
@@ -84,12 +84,12 @@ window.GAME_CONFIG = {
     shield:   { key: 'H', durationSec: 10, magnetRadius: 150 }
   },
   start: { coins: 0, shuriken: 3, giant: 0, shield: 0 }, // quà tặng lần chơi đầu tiên
-  maxStack: { shuriken: 99, giant: 9, shield: 9 },        // kho tối đa mỗi loại
+  maxStack: { shuriken: 999, giant: 99, shield: 99 },        // kho tối đa mỗi loại
 
   /* ---------- Cửa hàng ---------- */
   shop: {
     items: [
-      { id: 'shuriken', name: 'Phi tiêu x5',  give: 5, price: 20 },
+      { id: 'shuriken', name: 'Phi tiêu x5',  give: 5, price: 10 },
       { id: 'giant',    name: 'Khổng Lồ x1',  give: 1, price: 60 },
       { id: 'shield',   name: 'Khiên+Nam châm x1', give: 1, price: 50 }
     ],
