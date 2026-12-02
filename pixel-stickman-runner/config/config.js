@@ -105,7 +105,7 @@ window.GAME_CONFIG = {
 
   /* ---------- Nhiệm vụ hằng ngày ---------- */
   quests: {
-    perDay: 3,
+    perDay: 4,
     // type: meters | stars | coins | breaks | shurikens | score | giant | shield
     pool: [
       { id: 'm500',  type: 'meters',    goal: 500,  reward: 15, text: 'Chạy tổng cộng 500 m' },
