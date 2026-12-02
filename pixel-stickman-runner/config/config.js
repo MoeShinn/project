@@ -71,7 +71,7 @@ window.GAME_CONFIG = {
 
   /* ---------- Hộp quà (đã GIẢM tỉ lệ so với GDD: mỗi 5s - 60%) ---------- */
   gift: {
-    intervalSec: 14,       // cứ mỗi ngần này giây thì thử "quay" 1 lần
+    intervalSec: 10,       // cứ mỗi ngần này giây thì thử "quay" 1 lần
     chance: 0.35,          // xác suất có hộp quà mỗi lần quay
     weights: { shuriken: 55, giant: 20, shield: 25 }, // hộp quà ra skill nào
     amount: { shuriken: 3, giant: 1, shield: 1 }      // nhặt được bao nhiêu lượt
