@@ -50,7 +50,7 @@ window.GAME_CONFIG = {
     breakBase: 20,         // điểm phá 1 chướng ngại (nhân với combo)
     comboWindowSec: 3,     // phá tiếp trong ngần này giây thì tăng combo
     comboMax: 5,
-    coinsPer100Score: 10    // thưởng xu cuối ván: mỗi 100 điểm được bao nhiêu xu
+    coinsPer100Score: 2    // thưởng xu cuối ván: mỗi 100 điểm được bao nhiêu xu
   },
 
   /* ---------- Sinh chướng ngại ---------- */
