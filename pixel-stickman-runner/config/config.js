@@ -90,7 +90,7 @@ window.GAME_CONFIG = {
   shop: {
     items: [
       { id: 'shuriken', name: 'Phi tiêu x5',  give: 5, price: 10 },
-      { id: 'giant',    name: 'Khổng Lồ x1',  give: 1, price: 60 },
+      { id: 'giant',    name: 'Khổng Lồ x1',  give: 1, price: 70 },
       { id: 'shield',   name: 'Khiên+Nam châm x1', give: 1, price: 50 }
     ],
     // hue = góc màu (0-360) đổi băng đô + quần. null = màu gốc
